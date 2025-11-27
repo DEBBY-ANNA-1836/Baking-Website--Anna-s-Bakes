@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background same as others */
+.bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1010px;
+    background-image: url('../assets/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+/* Header same as your theme */
+.header {
+    background-color: bisque;
+    padding-bottom: 5px;
+}
+
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    font-family: "Lucida Handwriting", cursive;
+}
+
+.name p {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    background-color: rgb(247, 145, 236);
+    padding: 10px 0;
+}
+
+.nav a {
+    font-family: cursive;
+    font-size: large;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Contact form container matches your card color */
+.contact-container {
+    width: 650px;
+    margin: 150px auto;
+    background-color: rgb(248, 194, 243);
+    border-left: 10px solid rgb(247, 145, 236);
+    padding: 20px;
+    border-radius: 10px;
+    font-family: "Lucida Handwriting", cursive;
+    box-shadow: 0 0 10px rgb(248, 194, 243);
+}
+
+.contact-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form fields */
+form label {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-family: cursive;
+}
+
+/* Button matches navbar highlight theme */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(247, 145, 236);
+    border: none;
+    border-radius: 5px;
+    font-family: cursive;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: rgb(245, 120, 230);
+}

@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background same as others */
+.bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1010px;
+    background-image: url('../assets/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+/* Header same as your theme */
+.header {
+    background-color: bisque;
+    padding-bottom: 5px;
+}
+
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    font-family: "Lucida Handwriting", cursive;
+}
+
+.name p {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    background-color: rgb(247, 145, 236);
+    padding: 10px 0;
+}
+
+.nav a {
+    font-family: cursive;
+    font-size: large;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+/* Reviews Section */
+.review {
+    padding: 50px;
+    text-align: center;
+    font-family: "Lucida Handwriting", cursive;
+    position: relative;
+    z-index: 3;
+}
+
+.review h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.review-card {
+    width: 60%;
+    background-color: #ffe9fa;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    border-left: 10px solid rgb(247, 145, 236);
+    box-shadow: 0 0 10px rgb(248, 194, 243);
+}
+
+.review-card p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.review-card span {
+    font-size: 1rem;
+    color: #444;
+}
